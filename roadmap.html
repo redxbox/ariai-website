@@ -1,60 +1,206 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f7f7f5">
-<meta name="description" content="Explore AriAI's development roadmap, current priorities, and planned direction for a flexible Android AI client.">
-<meta name="robots" content="index,follow"><link rel="canonical" href="https://ariai.codes/roadmap.html"><link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<meta property="og:type" content="website"><meta property="og:site_name" content="AriAI"><meta property="og:title" content="AriAI Roadmap"><meta property="og:description" content="Explore AriAI's development roadmap, current priorities, and planned direction for a flexible Android AI client."><meta property="og:url" content="https://ariai.codes/roadmap.html">
-<title>AriAI Roadmap — Development priorities</title>
-<style>
-:root{--bg:#f7f7f5;--ink:#191a18;--muted:#73756e;--line:#e6e6e0;--accent:#d97843}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(920px,calc(100% - 44px));margin:auto}header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:750;letter-spacing:-.7px}.brand svg{width:29px;height:34px}.nav{display:flex;gap:20px;align-items:center;font-size:13px;color:#686a63}.nav a:hover{color:#111}.nav .pill{border:1px solid #d8d8d1;padding:10px 16px;border-radius:30px;color:var(--ink)}main{padding:82px 0 90px}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);font-weight:750}.intro{max-width:740px}.intro h1{font-size:clamp(46px,7vw,70px);letter-spacing:-4px;line-height:1.02;margin:18px 0}.intro p{font-size:16px;line-height:1.8;color:var(--muted)}.track{margin-top:48px;border-top:1px solid var(--line)}.phase{display:grid;grid-template-columns:170px 1fr;gap:28px;padding:28px 0;border-bottom:1px solid var(--line)}.tag{font-size:11px;letter-spacing:1px;color:var(--accent);font-weight:750;text-transform:uppercase}.phase h2{font-size:21px;letter-spacing:-.5px;margin:0 0 10px}.phase p,.phase li{font-size:14px;line-height:1.8;color:var(--muted)}.phase p{margin:0 0 10px}.phase ul{margin:8px 0;padding-left:19px}.note{margin-top:34px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}.note p{font-size:13px;line-height:1.8;color:var(--muted);margin:0}footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:11px;color:#8c8d86}@media(max-width:650px){header{height:auto;min-height:72px;gap:12px}.nav{gap:12px;flex-wrap:wrap;justify-content:flex-end}.nav a:nth-child(n+5){display:none}.phase{grid-template-columns:1fr;gap:12px}.intro h1{letter-spacing:-2.8px}}
-</style><meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="AriAI Roadmap — Development priorities">
-<meta name="twitter:description" content="Explore AriAI's development roadmap, current priorities, and planned direction for a flexible Android AI client.">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "AriAI Roadmap — Development priorities",
-  "url": "https://ariai.codes/roadmap.html",
-  "description": "Explore AriAI's development roadmap, current priorities, and planned direction for a flexible Android AI client.",
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "AriAI",
-    "url": "https://ariai.codes/"
-  }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://ariai.codes/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "AriAI Roadmap — Development priorities",
-      "item": "https://ariai.codes/roadmap.html"
-    }
-  ]
-}
-</script>
-</head>
-<body><div class="wrap">
-<header><a class="brand" href="/"><svg viewBox="0 0 36 42" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M18 3C14 11 5 18 5 27a13 13 0 0 0 26 0C31 18 22 11 18 3Z" stroke="#20211e" stroke-width="1.8"/><path d="M23 27c-1.5 3-4 4.5-7 4.5" stroke="#d97843" stroke-width="2" stroke-linecap="round"/></svg>AriAI</a><nav class="nav"><a href="/">Home</a><a href="/features.html">Features</a><a href="/about.html">About</a><a href="/changelog.html">Changelog</a><a class="pill" href="https://github.com/redxbox/ariai">GitHub ↗</a></nav></header>
-<main><div class="intro"><div class="eyebrow">An evolving project</div><h1>Thoughtful progress, in the open.</h1><p>This roadmap shares the areas guiding AriAI development. Priorities can change as the app is built, tested, and refined. No release dates are promised here.</p></div>
-<div class="track">
-<section class="phase"><div class="tag">Current focus</div><div><h2>Build a reliable foundation</h2><p>Establish the core Android experience and make everyday use dependable.</p><ul><li>Refine the main chat and navigation experience.</li><li>Improve API connection setup, testing, and configuration management.</li><li>Make model discovery and selection easier to understand.</li></ul></div></section>
-<section class="phase"><div class="tag">Next priorities</div><div><h2>Polish and usability</h2><p>Focus on the details that make a flexible client feel coherent.</p><ul><li>Improve loading, error, and empty states.</li><li>Review accessibility, responsive layouts, and visual consistency.</li><li>Test a wider range of provider configurations and model catalogs.</li></ul></div></section>
-<section class="phase"><div class="tag">Exploring</div><div><h2>Longer-term possibilities</h2><p>Ideas that may be evaluated after the core experience is stable.</p><ul><li>Additional conversation organization tools.</li><li>More customization options.</li><li>Further workflow improvements based on user feedback.</li></ul></div></section>
-</div>
-<div class="note"><p><strong>Important:</strong> Roadmap items are intentions, not commitments. Features, order, and timing may change. Follow the <a href="/changelog.html"><u>changelog</u></a> for confirmed updates, or share feedback through <a href="https://github.com/redxbox/ariai/issues"><u>GitHub Issues</u></a>.</p></div></main>
-<footer><span>© 2026 AriAI. All rights reserved.</span><span><a href="/">Home</a> · <a href="/features.html">Features</a> · <a href="/about.html">About</a> · <a href="/download.html">Download</a> · <a href="/faq.html">FAQ</a> · <a href="/privacy.html">Privacy</a></span></footer>
-</div></body></html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#080f13" />
+    <meta
+      name="description"
+      content="Explore AriAI's development roadmap, current priorities, and planned direction for a flexible Android AI client."
+    />
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href="https://ariai.codes/roadmap.html" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AriAI" />
+    <meta property="og:title" content="AriAI Roadmap" />
+    <meta
+      property="og:description"
+      content="Explore AriAI's development roadmap, current priorities, and planned direction for a flexible Android AI client."
+    />
+    <meta property="og:url" content="https://ariai.codes/roadmap.html" />
+    <title>AriAI Roadmap — Development priorities</title>
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="AriAI Roadmap — Development priorities"
+    />
+    <meta
+      name="twitter:description"
+      content="Explore AriAI's development roadmap, current priorities, and planned direction for a flexible Android AI client."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "AriAI Roadmap — Development priorities",
+        "url": "https://ariai.codes/roadmap.html",
+        "description": "Explore AriAI's development roadmap, current priorities, and planned direction for a flexible Android AI client.",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "AriAI",
+          "url": "https://ariai.codes/"
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://ariai.codes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "AriAI Roadmap — Development priorities",
+            "item": "https://ariai.codes/roadmap.html"
+          }
+        ]
+      }
+    </script>
+    <link rel="stylesheet" href="/site.css" />
+    <script src="/site.js" defer></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main"
+      ><span data-fa="رفتن به محتوا">Skip to content</span></a
+    >
+    <header class="site-header wrap">
+      <a class="brand" href="/" aria-label="AriAI home"
+        ><img src="/assets/ariai-icon.png" alt="" width="36" height="36" /><b
+          dir="ltr"
+          >Ari<span>AI</span></b
+        ></a
+      >
+      <nav class="desktop-nav" aria-label="Main">
+        <a data-fa="قابلیت‌ها" href="/#features" class="">Capabilities</a
+        ><a data-fa="شروع کار" href="/#start" class="">Getting started</a
+        ><a data-fa="درباره" href="/about.html" class="">About</a>
+      </nav>
+      <div class="header-actions">
+        <button
+          class="language"
+          type="button"
+          aria-label="Switch to Persian"
+          lang="fa"
+          hidden
+        >
+          فارسی <span aria-hidden="true">◎</span></button
+        ><a data-fa="دریافت آریا ↗" href="/download.html" class="button small"
+          >Get AriAI ↗</a
+        ><button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Menu"
+          hidden
+        >
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile" hidden>
+        <a data-fa="قابلیت‌ها" href="/#features" class="">Capabilities</a
+        ><a data-fa="شروع کار" href="/#start" class="">Getting started</a
+        ><a data-fa="درباره" href="/about.html" class="">About</a
+        ><a
+          data-fa="گیت‌هاب ↗"
+          href="https://github.com/redxbox/ariai"
+          class=""
+          >GitHub ↗</a
+        >
+      </nav>
+    </header>
+    <main id="main" class="wrap document-page">
+      <section class="intro">
+        <p data-fa="پروژه‌ای در حال تکامل" class="eyebrow">
+          AN EVOLVING PROJECT
+        </p>
+        <h1 data-fa="مسیری با توجه به جزئیات.">A thoughtful way forward.</h1>
+        <p
+          data-fa="توسعه را در مخزن اپ دنبال کن. اولویت‌ها ممکن است تغییر کنند؛ در اینجا تاریخ انتشار نسخه یا حضور در فروشگاه‌ها وعده داده نمی‌شود."
+          class="lead"
+        >
+          Follow development in the app repository. Priorities can change; no
+          release dates or store publication dates are promised here.
+        </p>
+      </section>
+      <div class="info-grid">
+        <article class="info-card">
+          <h2 data-fa="پایداری و بهبود تجربه">Reliability &amp; polish</h2>
+          <p
+            data-fa="بهبود پیوسته راه‌اندازی سرویس‌ها، انتخاب مدل، پیام‌های خطا و دسترس‌پذیری در تجربه اندروید."
+          >
+            Continue refining provider setup, model selection, error states and
+            accessibility across the Android experience.
+          </p>
+        </article>
+        <article class="info-card">
+          <h2 data-fa="انتشار">Distribution</h2>
+          <p
+            data-fa="انتشارهای گیت‌هاب مرجع دریافت رسمی است. اپ هنوز در کافه‌بازار، مایکت و گوگل‌پلی منتشر نشده است."
+          >
+            GitHub Releases is the official download destination. Cafe Bazaar,
+            Myket and Google Play are not published yet.
+          </p>
+        </article>
+        <article class="info-card">
+          <h2 data-fa="باز شدن از وب">Opening from the web</h2>
+          <p
+            data-fa="ارائه امکان باز کردن اپ از وب به تغییرات اندروید و تأیید ارتباط دامنه نیاز دارد. اپ فعلی از این قابلیت پشتیبانی نمی‌کند."
+          >
+            Verified App Links require Android app changes and domain
+            association before a website launch action can be offered. This is
+            not supported by the current app.
+          </p>
+        </article>
+      </div>
+      <div class="page-callout">
+        <a
+          data-fa="پیگیری توسعه اپ ↗"
+          href="https://github.com/redxbox/ariai/issues"
+          class="button"
+          >Follow app development ↗</a
+        >
+      </div>
+    </main>
+    <footer class="site-footer wrap">
+      <div class="footer-top">
+        <a class="brand" href="/" dir="ltr"
+          >Ari<span>AI</span
+          ><span class="brand-star" aria-hidden="true">✳</span></a
+        >
+        <p data-fa="انتخاب بیشتر، به سبک خودت.">
+          A little more choice. A little more you.
+        </p>
+      </div>
+      <nav aria-label="Footer">
+        <a data-fa="قابلیت‌ها" href="/features.html" class="">Capabilities</a
+        ><a data-fa="دریافت" href="/download.html" class="">Download</a
+        ><a data-fa="درباره" href="/about.html" class="">About</a
+        ><a data-fa="پرسش‌های رایج" href="/faq.html" class="">FAQ</a
+        ><a data-fa="تغییرات" href="/changelog.html" class="">Changelog</a
+        ><a data-fa="نقشه راه" href="/roadmap.html" class="">Roadmap</a
+        ><a data-fa="حریم خصوصی (انگلیسی)" href="/privacy.html" class=""
+          >Privacy (English)</a
+        ><a
+          data-fa="تماس در گیت‌هاب ↗"
+          href="https://github.com/redxbox/ariai"
+          class=""
+          >Contact on GitHub ↗</a
+        >
+      </nav>
+      <div class="footer-bottom">
+        <span data-fa="© ۲۰۲۶ آریا. تمامی حقوق محفوظ است."
+          >© 2026 AriAI. All rights reserved.</span
+        ><span dir="ltr">ANDROID · BUILT WITH INTENTION</span>
+      </div>
+    </footer>
+  </body>
+</html>

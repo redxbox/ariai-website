@@ -1,49 +1,401 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f7f7f5">
-<meta name="description" content="AriAI is a flexible Android AI client that brings your chosen AI providers and models together in one calm, customizable workspace.">
-<meta name="robots" content="index,follow">
-<link rel="canonical" href="https://ariai.codes/">
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="AriAI">
-<meta property="og:title" content="AriAI — Your AI. Your way.">
-<meta property="og:description" content="One calm place for the AI models you choose. Bring your providers together and make every conversation feel like yours.">
-<meta property="og:url" content="https://ariai.codes/">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="AriAI — Your AI. Your way.">
-<meta name="twitter:description" content="A flexible Android AI client for the models and providers you choose.">
-<title>AriAI — Your AI. Your way.</title>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "AriAI",
-  "applicationCategory": "UtilitiesApplication",
-  "operatingSystem": "Android",
-  "url": "https://ariai.codes/",
-  "description": "A flexible Android AI client that brings your chosen AI providers and models together in one customizable workspace.",
-  "author": {
-    "@type": "Organization",
-    "name": "AriAI",
-    "url": "https://ariai.codes/"
-  }
-}
-</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"AriAI","url":"https://ariai.codes/","publisher":{"@type":"Organization","name":"AriAI","url":"https://ariai.codes/"}}
-</script>
-<style>
-:root{--bg:#f7f7f5;--ink:#191a18;--muted:#73756e;--line:#e6e6e0;--accent:#d97843}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 44px));margin:auto}header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:750;letter-spacing:-.7px}.brand svg{width:29px;height:34px}.nav{display:flex;gap:28px;align-items:center;font-size:13px;color:#686a63}.nav a:hover{color:#111}.nav .cta{border:1px solid #d8d8d1;padding:10px 16px;border-radius:30px;color:#191a18}.hero{padding:100px 0 90px;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);font-weight:750}.hero h1{font-size:clamp(54px,7vw,86px);line-height:.98;letter-spacing:-5px;margin:22px 0;font-weight:730}.hero h1 span{color:#999a93}.lead{max-width:470px;color:var(--muted);font-size:17px;line-height:1.8}.actions{display:flex;align-items:center;gap:18px;margin-top:32px}.primary{background:#191a18;color:white;padding:15px 22px;border-radius:30px;font-size:13px;font-weight:650}.secondary{font-size:13px;color:#5e6059}.note{font-size:11px;color:#999a93;margin-top:22px}.visual{min-height:430px;position:relative;display:grid;place-items:center}.halo{position:absolute;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,#e9e8e1 0,#f0efe9 55%,transparent 73%)}.phone{position:relative;width:255px;height:420px;padding:15px;border:1px solid #d7d7d0;border-radius:34px;background:#ffffffd9;box-shadow:0 28px 75px #22222212;transform:rotate(3deg)}.status{height:22px;display:flex;justify-content:space-between;font-size:9px;color:#777}.apphead{display:flex;justify-content:space-between;align-items:center;padding:18px 2px;font-size:14px;font-weight:700}.model{font-size:9px;color:#777;border:1px solid #e8e8e3;border-radius:20px;padding:7px}.bubble{padding:13px;border-radius:14px;background:#f5f5f2;color:#666;font-size:10px;line-height:1.7;margin:8px 0}.bubble b{display:block;color:#222;margin-bottom:5px}.answer{margin:12px 0 0 24px;padding:13px;border:1px solid #edede8;border-radius:14px;background:white;font-size:10px;line-height:1.7}.composer{position:absolute;bottom:15px;left:15px;right:15px;border:1px solid #e7e7e0;border-radius:14px;background:white;padding:12px;color:#aaa;font-size:10px}.float{position:absolute;background:white;border:1px solid var(--line);border-radius:12px;padding:12px 15px;box-shadow:0 10px 30px #2221;font-size:11px;color:#5d5f58}.float.one{left:0;top:95px}.float.two{right:0;bottom:75px}.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent);margin-right:7px}.section{padding:76px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:28px;margin-bottom:32px}.section h2{font-size:36px;letter-spacing:-1.7px;margin:12px 0 0}.section-head p{max-width:390px;color:var(--muted);font-size:14px;line-height:1.7;margin:0}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature{background:#fff;border:1px solid var(--line);border-radius:17px;padding:26px;min-height:185px}.num{font-size:11px;color:var(--accent);letter-spacing:1px}.feature h3{font-size:17px;margin:34px 0 10px}.feature p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}.closing{text-align:center;padding:65px 0 82px}.closing h2{font-size:clamp(34px,5vw,52px);letter-spacing:-2px;margin:0 0 15px}.closing p{font-size:14px;color:var(--muted);margin:0 0 27px}footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:11px;color:#8c8d86}@media(max-width:760px){.wrap{width:calc(100% - 36px)}header{height:70px}.nav{gap:14px}.nav a:not(.cta):not(.download-link):not(.changelog-link):not(.about-link){display:none}.hero{padding:68px 0 55px;grid-template-columns:1fr;gap:20px}.hero h1{letter-spacing:-4px}.visual{min-height:420px}.float.one{left:0}.float.two{right:0}.section{padding:58px 0}.section-head{display:block}.section-head p{margin-top:15px}.features{grid-template-columns:1fr}.feature{min-height:150px}.feature h3{margin-top:23px}}
-</style>
-</head>
-<body><div class="wrap">
-<header><a class="brand" href="#"><svg viewBox="0 0 36 42" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M18 3C14 11 5 18 5 27a13 13 0 0 0 26 0C31 18 22 11 18 3Z" stroke="#20211e" stroke-width="1.8"/><path d="M23 27c-1.5 3-4 4.5-7 4.5" stroke="#d97843" stroke-width="2" stroke-linecap="round"/></svg>AriAI</a><nav class="nav"><a href="/features.html">Features</a><a class="about-link" href="/about.html">About</a><a class="download-link" href="/download.html">Download</a><a class="changelog-link" href="/changelog.html">Changelog</a><a href="/roadmap.html">Roadmap</a><a class="cta" href="https://github.com/redxbox/ariai">View on GitHub ↗</a></nav></header>
-<main><section class="hero" id="about"><div><div class="eyebrow">A more personal AI workspace</div><h1>Your AI.<br><span>Your way.</span></h1><p class="lead">One calm place for the AI models you choose. Bring your providers together, explore models, and make every conversation feel like yours.</p><div class="actions"><a class="primary" href="/download.html">Download status ↗</a><a class="secondary" href="#features">Discover features</a></div><div class="note">Built for Android · Made to stay flexible</div></div>
-<div class="visual"><div class="halo"></div><div class="float one"><span class="dot"></span>Multiple providers</div><div class="phone"><div class="status"><span>9:41</span><span>● ● ●</span></div><div class="apphead"><span>AriAI</span><span class="model">Choose model⌄</span></div><div class="bubble"><b>What can you help me with?</b>Ask anything. Switch models whenever you need.</div><div class="answer">I can help you think through ideas, write, learn, and build. What shall we work on?</div><div class="composer">Message AriAI…</div></div><div class="float two">One workspace. <b>Many models.</b></div></div></section>
-<section class="section" id="features"><div class="section-head"><div><div class="eyebrow">Made for your workflow</div><h2>More choice. Less clutter.</h2></div><p>AriAI brings flexibility and a thoughtful interface together, so the technology stays out of your way.</p></div><div class="features"><article class="feature"><div class="num">01 / CONNECT</div><h3>Your providers, together</h3><p>Keep your AI services in one place and move between them without changing your workflow.</p></article><article class="feature"><div class="num">02 / EXPLORE</div><h3>Find the right model</h3><p>Browse available models and choose the one that fits the task at hand.</p></article><article class="feature"><div class="num">03 / FOCUS</div><h3>A calmer workspace</h3><p>A clean, considered interface that puts your conversations and ideas first.</p></article></div></section>
-<section class="closing"><h2>Make AI feel like yours.</h2><p>Discover AriAI and follow the project as it grows.</p><a class="primary" href="https://github.com/redxbox/ariai">Visit the GitHub project ↗</a></section></main>
-<footer><span>© 2026 AriAI. All rights reserved.</span><span><a href="/features.html">Features</a> · <a href="/roadmap.html">Roadmap</a> · <a href="/about.html">About</a> · <a href="/download.html">Download</a> · <a href="/changelog.html">Changelog</a> · <a href="/faq.html">FAQ</a> · <a href="/privacy.html">Privacy Policy</a></span></footer></div></body></html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#080f13" />
+    <meta
+      name="description"
+      content="AriAI is a flexible Android AI client that brings your chosen AI providers and models together in one calm, customizable workspace."
+    />
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href="https://ariai.codes/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AriAI" />
+    <meta property="og:title" content="AriAI — Your AI. Your way." />
+    <meta
+      property="og:description"
+      content="One calm place for the AI models you choose. Bring your providers together and make every conversation feel like yours."
+    />
+    <meta property="og:url" content="https://ariai.codes/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AriAI — Your AI. Your way." />
+    <meta
+      name="twitter:description"
+      content="A flexible Android AI client for the models and providers you choose."
+    />
+    <title>AriAI — Your AI. Your way.</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "AriAI",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Android",
+        "url": "https://ariai.codes/",
+        "description": "A flexible Android AI client that brings your chosen AI providers and models together in one customizable workspace.",
+        "author": {
+          "@type": "Organization",
+          "name": "AriAI",
+          "url": "https://ariai.codes/"
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "AriAI",
+        "url": "https://ariai.codes/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "AriAI",
+          "url": "https://ariai.codes/"
+        }
+      }
+    </script>
+
+    <link rel="stylesheet" href="/site.css" />
+    <script src="/site.js" defer></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main"
+      ><span data-fa="رفتن به محتوا">Skip to content</span></a
+    >
+    <header class="site-header wrap">
+      <a class="brand" href="/" aria-label="AriAI home"
+        ><img src="/assets/ariai-icon.png" alt="" width="36" height="36" /><b
+          dir="ltr"
+          >Ari<span>AI</span></b
+        ></a
+      >
+      <nav class="desktop-nav" aria-label="Main">
+        <a data-fa="قابلیت‌ها" href="/#features" class="">Capabilities</a
+        ><a data-fa="شروع کار" href="/#start" class="">Getting started</a
+        ><a data-fa="درباره" href="/about.html" class="">About</a>
+      </nav>
+      <div class="header-actions">
+        <button
+          class="language"
+          type="button"
+          aria-label="Switch to Persian"
+          lang="fa"
+          hidden
+        >
+          فارسی <span aria-hidden="true">◎</span></button
+        ><a data-fa="دریافت آریا ↗" href="/download.html" class="button small"
+          >Get AriAI ↗</a
+        ><button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Menu"
+          hidden
+        >
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile" hidden>
+        <a data-fa="قابلیت‌ها" href="/#features" class="">Capabilities</a
+        ><a data-fa="شروع کار" href="/#start" class="">Getting started</a
+        ><a data-fa="درباره" href="/about.html" class="">About</a
+        ><a
+          data-fa="گیت‌هاب ↗"
+          href="https://github.com/redxbox/ariai"
+          class=""
+          >GitHub ↗</a
+        >
+      </nav>
+    </header>
+    <main id="main" class="wrap">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="live-dot" aria-hidden="true"></span
+            ><span data-fa="فضای شخصی هوش مصنوعی تو"
+              >YOUR PERSONAL AI WORKSPACE</span
+            >
+          </p>
+          <h1>
+            <span data-fa="هوش مصنوعی تو.">Your AI.</span><br /><span
+              data-fa="به سبک خودت."
+              class="gradient-text"
+              >On your terms.</span
+            >
+          </h1>
+          <p
+            data-fa="فضایی آرام برای ایده‌های بزرگ. سرویس‌های هوش مصنوعی محبوبت را در یک اپ اندرویدی منظم کنار هم داشته باش."
+            class="lead"
+          >
+            A quieter space for bigger ideas. Bring your favorite AI providers
+            together in one thoughtful Android app.
+          </p>
+          <div class="actions">
+            <a
+              data-fa="دریافت آریا برای اندروید ↗"
+              href="/download.html"
+              class="button"
+              >Get AriAI for Android ↗</a
+            ><a data-fa="کشف قابلیت‌ها ↓" href="#features" class="text-link"
+              >Explore the possibilities ↓</a
+            >
+          </div>
+          <p class="hero-note">
+            <span aria-hidden="true">◇</span>
+            <span data-fa="اندروید ۸+ · کلیدهای API خودت · فارسی و انگلیسی"
+              >Android 8+ · Your own API keys · Persian &amp; English</span
+            >
+          </p>
+        </div>
+        <div
+          class="hero-visual"
+          role="img"
+          aria-label="Official AriAI app icon, surrounded by supported providers"
+        >
+          <div class="visual-grid"></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <span class="orbit-dot dot-one"></span
+          ><span class="orbit-dot dot-two"></span>
+          <div class="visual-label" dir="ltr">
+            <span class="live-dot"></span>
+            <span data-fa="فضایی که مال توست">A WORKSPACE THAT'S YOURS</span>
+          </div>
+          <div class="app-object">
+            <img
+              src="/assets/ariai-icon.png"
+              alt=""
+              width="224"
+              height="224"
+              fetchpriority="high"
+            />
+            <div>
+              <b dir="ltr">AriAI</b
+              ><span data-fa="مدل‌های متنوع، یک فضا."
+                >Many models. One space.</span
+              >
+            </div>
+          </div>
+          <div class="provider-label p-one" dir="ltr">
+            <span>✳</span> OpenAI
+          </div>
+          <div class="provider-label p-two" dir="ltr">
+            <span>✦</span> Gemini
+          </div>
+          <div class="provider-label p-three" dir="ltr">
+            <span>✺</span> Anthropic
+          </div>
+          <div class="visual-bottom">
+            <span data-fa="سرویس‌های تو، در کنار هم."
+              >YOUR PROVIDERS. CONNECTED.</span
+            ><span aria-hidden="true">↗</span>
+          </div>
+        </div>
+      </section>
+      <div class="provider-strip">
+        <p data-fa="جایی برای مدل‌هایی که انتخاب می‌کنی">
+          A place for the models you choose
+        </p>
+        <div dir="ltr">
+          <span>OpenAI</span><span>Gemini</span><span>Anthropic</span
+          ><span>Ollama</span
+          ><span class="compatible"
+            ><span data-fa="+ APIهای سازگار">+ compatible APIs</span></span
+          >
+        </div>
+      </div>
+      <section class="section" id="features">
+        <div class="section-heading split">
+          <div>
+            <p data-fa="مسیر کوتاه‌تر، امکان بیشتر." class="eyebrow">
+              LESS FRICTION. MORE POSSIBILITY.
+            </p>
+            <h2 data-fa="یک فضا، دنیایی از انتخاب.">
+              One space. A wider world.
+            </h2>
+          </div>
+          <p
+            data-fa="برای نوشتن، فهمیدن، کشف کردن و ساختن. هوش مصنوعی مناسب کارت را انتخاب کن."
+          >
+            For the things you want to write, understand, explore and build.
+            Choose the intelligence that fits.
+          </p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="card-number">01<span aria-hidden="true">⌘</span></div>
+            <h3 data-fa="مدل‌های تو، انتخاب تو.">Your models. Your choice.</h3>
+            <p
+              data-fa="به OpenAI، Gemini، Anthropic، Ollama یا سرویس‌های سازگار با OpenAI وصل شو و برای هر کار مدل مناسب را انتخاب کن."
+            >
+              Connect OpenAI, Gemini, Anthropic, Ollama or an OpenAI-compatible
+              endpoint. Switch models to suit the task.
+            </p>
+          </article>
+          <article class="feature-card">
+            <div class="card-number">02<span aria-hidden="true">⑂</span></div>
+            <h3 data-fa="برای ایده‌هایت جا باز کن.">
+              Make room for your ideas.
+            </h3>
+            <p
+              data-fa="گفتگوها را در پوشه‌ها مرتب کن، شاخه‌های تازه بساز و با عامل‌های سفارشی و دستورهای سیستمی پاسخ‌ها را تنظیم کن."
+            >
+              Organize conversations in folders, branch a discussion, and shape
+              replies with custom agents and system prompts.
+            </p>
+          </article>
+          <article class="feature-card">
+            <div class="card-number">03<span aria-hidden="true">✧</span></div>
+            <h3 data-fa="فراتر از یک پیام متنی.">Go beyond a text prompt.</h3>
+            <p
+              data-fa="تصویر و سند اضافه کن، متن فارسی و انگلیسی را روی دستگاه استخراج کن و از جستجو و ابزارهای اختیاری MCP کمک بگیر. پشتیبانی به ارائه‌دهنده بستگی دارد."
+            >
+              Add images and documents, extract Persian or English text
+              on-device, and use optional search and MCP tools. Support varies
+              by provider.
+            </p>
+          </article>
+        </div>
+        <p class="section-note">
+          <span
+            data-fa="قابلیت‌ها بر اساس کد فعلی اپ معرفی شده‌اند. دسترسی به مدل‌ها، تولید رسانه و ابزارها به سرویس انتخابی تو بستگی دارد."
+            >Capabilities reflect the current app source. Model, media and tool
+            availability depend on your configured provider.</span
+          >
+          <a
+            data-fa="مشاهده کد اپ ↗"
+            href="https://github.com/redxbox/ariai"
+            class=""
+            >Explore the source ↗</a
+          >
+        </p>
+      </section>
+      <section class="control-panel">
+        <div class="control-symbol" aria-hidden="true">✳</div>
+        <div>
+          <p data-fa="شخصی، از همان ابتدا" class="eyebrow">
+            PERSONAL BY DESIGN
+          </p>
+          <h2 data-fa="فضای کارت، همراه خودت.">
+            Your workspace stays with you.
+          </h2>
+          <p
+            data-fa="گفتگوها روی دستگاهت می‌مانند و اطلاعات اتصال با Android Keystore رمزنگاری می‌شوند. با ارسال پیام، محتوا به سرویس انتخابی تو فرستاده می‌شود و تابع سیاست‌های همان سرویس است."
+          >
+            Conversations live on your device. Provider credentials are
+            encrypted with Android Keystore. When you send a message, it goes to
+            your selected provider; its data policies apply.
+          </p>
+          <a
+            data-fa="سیاست حریم خصوصی (انگلیسی) ↗"
+            href="/privacy.html"
+            class="text-link"
+            >Read the privacy policy (English) ↗</a
+          >
+        </div>
+      </section>
+      <section class="section start-section" id="start">
+        <div class="section-heading">
+          <p data-fa="شروعی ساده" class="eyebrow">A SIMPLE START</p>
+          <h2 data-fa="از دریافت اپ تا اولین ایده.">
+            From download to your first idea.
+          </h2>
+          <p data-fa="سه قدم، سرویس‌های خودت، با ریتم خودت.">
+            Three steps. Your own providers. Your own pace.
+          </p>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="step-number">01</span>
+            <div>
+              <h3 data-fa="اپ اندروید را دریافت کن">Get the Android app</h3>
+              <p
+                data-fa="صفحه انتشارهای گیت‌هاب را باز کن و در صورت انتشار رسمی، فایل APK را دریافت کن. اندروید ۸ یا بالاتر لازم است."
+              >
+                Open GitHub Releases and use the APK attached to an official
+                release, when available. Android 8.0 or later is required.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="step-number">02</span>
+            <div>
+              <h3 data-fa="ارائه‌دهنده‌ات را وصل کن">Connect your provider</h3>
+              <p
+                data-fa="در تنظیمات ← ارائه‌دهندگان، سرویس و اطلاعات اتصال خودت را وارد کن، فهرست مدل‌ها را بگیر و ذخیره کن."
+              >
+                In Settings → Providers, add a service and its credentials,
+                fetch the models, then save.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="step-number">03</span>
+            <div>
+              <h3 data-fa="مدل را انتخاب کن و شروع کن.">
+                Pick a model. Make it yours.
+              </h3>
+              <p
+                data-fa="در گفتگو، ارائه‌دهنده و مدل را انتخاب کن. کلید، اعتبار یا دسترسی رایگان همراه اپ نیست؛ هزینه‌ها به سرویس انتخابی بستگی دارند."
+              >
+                Choose your provider and model in a chat. Keys, credits and free
+                model access are not included; provider charges may apply.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+      <section class="download-banner">
+        <div>
+          <p class="eyebrow" data-fa="اندروید، کمی شخصی‌تر.">
+            ANDROID. JUST A LITTLE MORE PERSONAL.
+          </p>
+          <h2 data-fa="برای ایده بعدی‌ات جا باز کن.">
+            Make room for your next idea.
+          </h2>
+          <p data-fa="دریافت رسمی و یادداشت‌های انتشار در گیت‌هاب.">
+            Find official downloads and release notes on GitHub.
+          </p>
+        </div>
+        <a data-fa="دریافت آریا ↗" href="/download.html" class="button"
+          >Get AriAI ↗</a
+        >
+      </section>
+    </main>
+    <footer class="site-footer wrap">
+      <div class="footer-top">
+        <a class="brand" href="/" dir="ltr"
+          >Ari<span>AI</span
+          ><span class="brand-star" aria-hidden="true">✳</span></a
+        >
+        <p data-fa="انتخاب بیشتر، به سبک خودت.">
+          A little more choice. A little more you.
+        </p>
+      </div>
+      <nav aria-label="Footer">
+        <a data-fa="قابلیت‌ها" href="/features.html" class="">Capabilities</a
+        ><a data-fa="دریافت" href="/download.html" class="">Download</a
+        ><a data-fa="درباره" href="/about.html" class="">About</a
+        ><a data-fa="پرسش‌های رایج" href="/faq.html" class="">FAQ</a
+        ><a data-fa="تغییرات" href="/changelog.html" class="">Changelog</a
+        ><a data-fa="نقشه راه" href="/roadmap.html" class="">Roadmap</a
+        ><a data-fa="حریم خصوصی (انگلیسی)" href="/privacy.html" class=""
+          >Privacy (English)</a
+        ><a
+          data-fa="تماس در گیت‌هاب ↗"
+          href="https://github.com/redxbox/ariai"
+          class=""
+          >Contact on GitHub ↗</a
+        >
+      </nav>
+      <div class="footer-bottom">
+        <span data-fa="© ۲۰۲۶ آریا. تمامی حقوق محفوظ است."
+          >© 2026 AriAI. All rights reserved.</span
+        ><span dir="ltr">ANDROID · BUILT WITH INTENTION</span>
+      </div>
+    </footer>
+  </body>
+</html>
