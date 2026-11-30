@@ -6,7 +6,7 @@ A static Persian/English showcase and download site for the [AriAI Android app](
 python3 -m http.server 8080
 ```
 
-Open `http://localhost:8080/`. Use `?lang=fa` for Persian RTL or `?lang=en` for English. The language button remembers the choice locally when storage is available; internal links also carry it. Without JavaScript, English content and downloads remain accessible. The existing privacy policy stays in English and is identified as such.
+Open `http://localhost:8080/`. English (LTR) is the first-visit default, including for browsers with a Persian locale. Use the visible فارسی / English button to switch, or `?lang=fa` for Persian RTL and `?lang=en` for English. An explicit URL choice takes precedence over the saved preference; browser locale is never used. The language button remembers the choice locally when storage is available; internal links also carry it. Initial HTML declares English and LTR, so first visits never need to render Persian before English. Without JavaScript, English content and downloads remain accessible. The existing privacy policy stays in English and is identified as such.
 
 ## Content and assets
 

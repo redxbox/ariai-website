@@ -8,6 +8,7 @@
     /* Storage can be disabled. */
   }
   const requestedLanguage = params.get("lang");
+  // An explicit URL or saved choice wins; browser locale never changes the English default.
   let language = validLanguage(requestedLanguage)
     ? requestedLanguage
     : validLanguage(savedLanguage)
@@ -33,17 +34,18 @@
     });
     languageButton.textContent = language === "fa" ? "English ◎" : "فارسی ◎";
     languageButton.lang = language === "fa" ? "en" : "fa";
+    languageButton.dir = language === "fa" ? "ltr" : "rtl";
     languageButton.setAttribute(
       "aria-label",
-      language === "fa" ? "Switch to English" : "تغییر زبان به فارسی",
+      language === "fa" ? "تغییر زبان به English" : "Switch to فارسی",
     );
     document
       .querySelector(".hero-visual")
       ?.setAttribute(
         "aria-label",
         language === "fa"
-          ? "آیکون رسمی آریا در کنار ارائه‌دهندگان پشتیبانی‌شده"
-          : "Official AriAI app icon, surrounded by supported providers",
+          ? "نشان آریا در کنار ارائه‌دهندگان پشتیبانی‌شده"
+          : "AriAI logo, surrounded by supported providers",
       );
     document.querySelectorAll("a[href]").forEach((anchor) => {
       const url = new URL(anchor.getAttribute("href"), location.href);

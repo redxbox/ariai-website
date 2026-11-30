@@ -57,6 +57,11 @@ class SiteChecks(unittest.TestCase):
 
     def test_metadata_and_content_landmarks(self):
         for name, page in self.pages.items():
+            document = next(attrs for tag, attrs in page.tags if tag == 'html')
+            self.assertEqual((document.get('lang'), document.get('dir')), ('en', 'ltr'), name)
+            switch = next(attrs for tag, attrs in page.tags if tag == 'button' and attrs.get('class') == 'language')
+            self.assertEqual((switch.get('lang'), switch.get('dir')), ('fa', 'rtl'), name)
+            self.assertIn('فارسی', switch.get('aria-label', ''), name)
             self.assertEqual(sum(tag == 'h1' for tag, _ in page.tags), 1, name)
             self.assertEqual(sum(tag == 'main' for tag, _ in page.tags), 1, name)
             if name != '404.html':
