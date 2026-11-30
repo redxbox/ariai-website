@@ -140,7 +140,9 @@ h3 {
   color: var(--ink);
 }
 .brand img {
-  border-radius: 10px;
+  display: block;
+  flex: none;
+  border-radius: 4px;
 }
 .brand b {
   font-weight: 600;
@@ -366,7 +368,7 @@ h3 {
     0 0 70px #8ce7d510;
 }
 .app-object img {
-  border-radius: 24px;
+  border-radius: 4px;
   display: block;
   width: 180px;
   height: 180px;
@@ -649,11 +651,7 @@ h3 {
 }
 .footer-top .brand {
   font-size: 30px;
-  gap: 0;
-}
-.brand-star {
-  font-size: 20px;
-  margin-inline-start: 10px;
+  gap: 11px;
 }
 .footer-top p {
   font-size: 12px;
@@ -716,7 +714,7 @@ h3 {
 .release-heading img {
   width: 70px;
   height: 70px;
-  border-radius: 17px;
+  border-radius: 4px;
 }
 .release-heading h2 {
   font-size: 25px;
@@ -1165,9 +1163,9 @@ html[lang="fa"] .control-panel h2 {
     gap: 8px;
   }
   .brand img {
-    width: 29px;
-    height: 29px;
-    border-radius: 8px;
+    width: 32px;
+    height: 32px;
+    border-radius: 4px;
   }
   .header-actions {
     gap: 12px;
@@ -1214,7 +1212,7 @@ html[lang="fa"] .control-panel h2 {
   .app-object img {
     width: 158px;
     height: 158px;
-    border-radius: 20px;
+    border-radius: 4px;
   }
   .app-object div {
     padding-top: 13px;
